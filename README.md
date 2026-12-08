@@ -47,12 +47,12 @@ Total: **1,646** lines of code across **33** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 0 | 1 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-08 | 0 | 2 | 0 | 0 | 0 | 2 |
-| 90d | 2026-09-08 | 0 | 2 | 0 | 0 | 0 | 2 |
-| last180d | 2026-06-10 | 0 | 2 | 0 | 0 | 0 | 2 |
-| 360d | 2025-12-12 | 0 | 22 | 0 | 0 | 0 | 25 |
-| last720d | 2024-12-17 | 3 | 62 | 1 | 0 | 3 | 85 |
+| 30d | 2026-11-08 | 0 | 1 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-09 | 0 | 2 | 0 | 0 | 0 | 2 |
+| 90d | 2026-09-09 | 0 | 2 | 0 | 0 | 0 | 2 |
+| last180d | 2026-06-11 | 0 | 2 | 0 | 0 | 0 | 2 |
+| 360d | 2025-12-13 | 0 | 22 | 0 | 0 | 0 | 25 |
+| last720d | 2024-12-18 | 3 | 62 | 1 | 0 | 3 | 85 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for act3 lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261207.yml` · 2026-12-07T06:08:30Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T09:46:48Z._
