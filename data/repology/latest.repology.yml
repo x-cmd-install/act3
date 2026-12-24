@@ -43,3 +43,15 @@
     - phanirithvij2000@gmail.com
   licenses:
     - MIT
+- repo: vaur
+  srcname: act3-bin
+  binname: act3-bin
+  visiblename: act3-bin
+  version: 2.0.0
+  origversion: 2.0.0-1
+  status: newest
+  summary: Glance at the last 3 runs of your GitHub Actions workflows
+  maintainers:
+    - ahp@aur
+  licenses:
+    - MIT
